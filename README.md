@@ -56,7 +56,7 @@
 
 `uvicorn app:app` 을 띄우면 http://localhost:8000 에서 검색 화면을 쓸 수 있습니다. `/search?q=` 는 5번 방식의 상위 10편과 작품마다 잡힌 신호(키워드, 제목, 의미, 태그), 한영 복원, 장르어 확장을 돌려줍니다.
 
-시연 영상: https://ljhljh0703-cmd.github.io/webtoon-search-lab/
+데모 영상(네 사례): https://ljhljh0703-cmd.github.io/webtoon-search-lab/
 
 ## 구성
 
