@@ -4,7 +4,7 @@ import numpy as np, pandas as pd
 from rank_bm25 import BM25Okapi
 from rapidfuzz import fuzz
 from ko_titles import KO
-from queries import KNOWN, GENRE
+from queries import KNOWN, GENRE, LONGTAIL, LONGTAIL_TYPO
 
 K = pd.read_pickle('kr_clean.pkl').reset_index(drop=True)
 K['ko'] = K.id.map(KO).fillna('')
@@ -166,6 +166,10 @@ def build_queries():
         return ''.join(out)
     for gid in list(KO.keys())[30:50]:
         Q.append(('hanyoung', to_keys(KO[gid]), gid))
+    LT = [(t, q, g) for t, q, g in LONGTAIL]
+    for gid in LONGTAIL_TYPO:
+        x = K.title_romaji[ID2I[gid]].lower()
+        p = rnd.randrange(1, len(x) - 1); LT.append(('romaji_typo', x[:p] + x[p + 1:], gid))
     # 개발용과 시험용: 유형마다 번갈아 나눔
     # 아는 작품 찾기는 정답 작품 단위로 나눠 같은 작품이 양쪽에 들어가지 않게 한다. 장르 질의는 유형 안에서 번갈아
     def work_split(g):
@@ -179,6 +183,7 @@ def build_queries():
         else:
             sp = work_split(g)
         out.append(dict(type=t, q=q, gold=g, split=sp))
+    out += [dict(type=t, q=q, gold=g, split='longtail') for t, q, g in LT]
     return out
 
 def ndcg(rel, order, k=10):
@@ -193,6 +198,7 @@ def mrr(rel, order, k=10):
         if x is not None and rel[x] >= 2: return 1 / (i + 1)
     return 0
 
-def recall(rel, order, k=10):
+def hit(rel, order, k=10):
+    # 적중률@10: 정답이 1편이면 상위 10개 안에 있는가(0 또는 1), 장르 질의는 상위 10개 중 2점 정답 비율
     tot = (rel >= 2).sum()
     return (rel[order[:k]] >= 2).sum() / min(tot, k) if tot else 0

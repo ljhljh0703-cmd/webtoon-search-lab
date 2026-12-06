@@ -79,3 +79,23 @@ GENRE = [
 ("en_genre","kingdom building fantasy",[["kingdom management"]]),
 ("en_genre","zombie survival",[["zombie"],["survival","post-apocalyptic"]]),
 ]
+# 비인기작 질의: 시스템을 고정한 뒤 인기 300위 밖 작품으로 따로 만든 질의. 개발에 쓰지 않고 한 번만 잰다
+LONGTAIL = [
+("en_plot","chef ends up in a fantasy world with dragons and opens a restaurant",174104),
+("en_plot","war hero escorts a famous female prison escape artist to an island prison",143099),
+("en_plot","glitched npc whose town gets deleted by the system admin",132128),
+("en_plot","mosquitoes evolved into predators and only a few thousand humans are left",102896),
+("en_plot","painter in 1930s gyeongseong hired to paint an old woman's portrait",121775),
+("en_plot","fairy whose robe was stolen by a woodcutter is now an actress accused of murder",156564),
+("en_plot","top ranked raid leader trapped in a game as an npc",147561),
+("en_plot","man wakes up in a room with no windows and no memory and gets three meals a day",181313),
+("ko_plot","옥상에서 떨어져서 10년 동안 식물인간이었던 모범생",165202),
+("ko_plot","한국이 격투기 중심인 세상에서 약골이 격투 고등학교 들어감",107327),
+("ko_plot","배달하다 차에 치였는데 무림 집안 둘째 아들로 깨어남",159445),
+("ko_plot","억울하게 처형당한 공주가 다섯 살로 돌아가서 사람 속마음을 읽음",156488),
+("ko_plot","다 가진 남자가 죽고 가난한 집 아기로 다시 태어남",188621),
+("ko_plot","고아로 힘들게 살다가 집 산 날 쓰러져서 막장 드라마 속으로 들어감",180276),
+("ko_plot","얼음 황무지로 쫓겨난 작은 왕국을 마법사랑 같이 살리는 영주",136352),
+("ko_plot","재벌 3세들이 도박판 벌이는 학교에 전학 온 학생",110166),
+]
+LONGTAIL_TYPO = [100793, 40249, 169148, 149330]

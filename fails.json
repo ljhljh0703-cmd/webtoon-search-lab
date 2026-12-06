@@ -1,6 +1,7 @@
 {
  "fails": [
   {
+   "split": "test",
    "type": "ko_plot",
    "q": "권투 천재 나오는 웹툰",
    "gold": "The Boxer",
@@ -11,6 +12,7 @@
    ]
   },
   {
+   "split": "test",
    "type": "ko_plot",
    "q": "아빠 손에 처형당하는 공주로 빙의",
    "gold": "Eoneu Nal Gongjuga Doeeobeoryeotda",
@@ -21,6 +23,7 @@
    ]
   },
   {
+   "split": "test",
    "type": "ko_plot",
    "q": "4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사",
    "gold": "4000 Nyeon Mane Gwihwanhan Daemadosa",
@@ -31,6 +34,7 @@
    ]
   },
   {
+   "split": "test",
    "type": "hanyoung",
    "q": "skxorhdwk,shfurcjswoehlek",
    "gold": "Natae Gongja, Nolyeog Cheonjae Doeda",
@@ -41,6 +45,7 @@
    ]
   },
   {
+   "split": "test",
    "type": "hanyoung",
    "q": "8zmffotmakqjqtkdmlghlrnl",
    "gold": "8 Class Mabeopsaui Hoegwi",
@@ -48,6 +53,94 @@
     "Supyeongseon",
     "Jeonjijeok Dokja Sijeom",
     "Oemo Jisangjuui"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "옥상에서 떨어져서 10년 동안 식물인간이었던 모범생",
+   "gold": "Agui Deunggyo",
+   "got": [
+    "Naman Aneun Juingongdeul",
+    "Gyeoul Jina Beojkkoch",
+    "Horang Gongpo Danpyeonseon"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "한국이 격투기 중심인 세상에서 약골이 격투 고등학교 들어감",
+   "gold": "Gyeok Gi 3 Ban",
+   "got": [
+    "God of High School",
+    "Iphagyongbyeong",
+    "Noblesse"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "배달하다 차에 치였는데 무림 집안 둘째 아들로 깨어남",
+   "gold": "Murime Tteoreojin Hyeondaein",
+   "got": [
+    "Geomsulmyeongga Mangnaeadeul",
+    "Hurejasik",
+    "Iphagyongbyeong"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "억울하게 처형당한 공주가 다섯 살로 돌아가서 사람 속마음을 읽음",
+   "gold": "Sangtaechang Boneun Agi Hwangnyeonim",
+   "got": [
+    "Eoneu Nal Gongjuga Doeeobeoryeotda",
+    "Gwihwanjaui Mabeobeun Teukbyeolhaeya Hamnida",
+    "Bukgeom Jeongi"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "다 가진 남자가 죽고 가난한 집 아기로 다시 태어남",
+   "gold": "I Jibaneul Ireukyeoseugetseumnida!",
+   "got": [
+    "2022 Scroll Geumji",
+    "Baekjakgaui Mangnaniga Doeeotda",
+    "2019 Rookie Danpyeonseon: Jiok Camp"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "고아로 힘들게 살다가 집 산 날 쓰러져서 막장 드라마 속으로 들어감",
+   "gold": "Makjangdeuramae Gatyeobeoryeotda",
+   "got": [
+    "2019 Rookie Danpyeonseon: Jiok Camp",
+    "2022 Scroll Geumji",
+    "The Boxer"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "얼음 황무지로 쫓겨난 작은 왕국을 마법사랑 같이 살리는 영주",
+   "gold": "A, Jjom Chameuseyo Yeongjunim!",
+   "got": [
+    "Muhanui Mabeopsa",
+    "Gwihwanjaui Mabeobeun Teukbyeolhaeya Hamnida",
+    "Iphagyongbyeong"
+   ]
+  },
+  {
+   "split": "longtail",
+   "type": "ko_plot",
+   "q": "재벌 3세들이 도박판 벌이는 학교에 전학 온 학생",
+   "gold": "Sesangeun Dongwa Gwollyeok",
+   "got": [
+    "Gyeok Gi 3 Ban",
+    "Iphagyongbyeong",
+    "Moonstruck"
    ]
   }
  ],
@@ -61,5 +154,16 @@
   "logpop": 584,
   "is_ko": 3,
   "title_intent": 143
+ },
+ "gain": {
+  "bm25": 97.5,
+  "bm25_x": 1238.5,
+  "title": 175.5,
+  "title_hy": 2160.2,
+  "e5": 2264.2,
+  "tagm": 487.3,
+  "logpop": 4688.4,
+  "is_ko": 1.0,
+  "title_intent": 547.0
  }
 }
