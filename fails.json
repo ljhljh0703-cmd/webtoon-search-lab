@@ -1,0 +1,45 @@
+{
+ "fails": [
+  {
+   "type": "ko_title",
+   "q": "회귀자 사용 설명서",
+   "gold": "Hoegwija Sayongseolmyeongseo",
+   "got": [
+    "Tusinjeonsaenggi",
+    "Eoneu Nal Gongjuga Doeeobeoryeotda",
+    "Geomsulmyeongga Mangnaeadeul"
+   ]
+  },
+  {
+   "type": "en_plot",
+   "q": "teenager stuck in an apartment while residents turn into monsters",
+   "gold": "Sweet Home",
+   "got": [
+    "Jipguseok Jeoldaeja",
+    "Apocalypse-e Mullyu Center-reul Sumgim",
+    "Sarinma Lewellyn-ssi-ui Nangmanjeogin Jeongchan"
+   ]
+  },
+  {
+   "type": "hanyoung",
+   "q": "skxorhdwk,shfurcjswoehlek",
+   "gold": "Natae Gongja, Nolyeog Cheonjae Doeda",
+   "got": [
+    "Cheolhyeolgeomga Sanyanggaeui Hoegwi",
+    "Hurejasik",
+    "Sweet Home"
+   ]
+  }
+ ],
+ "imp": {
+  "bm25": 242,
+  "bm25_x": 523,
+  "title": 259,
+  "title_hy": 185,
+  "e5": 558,
+  "tagm": 295,
+  "logpop": 631,
+  "is_ko": 12,
+  "title_intent": 95
+ }
+}

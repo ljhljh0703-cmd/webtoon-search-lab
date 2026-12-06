@@ -1,0 +1,7 @@
+pandas
+numpy
+rank_bm25
+rapidfuzz
+sentence-transformers
+lightgbm
+tabulate
