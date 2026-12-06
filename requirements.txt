@@ -5,3 +5,5 @@ rapidfuzz
 sentence-transformers
 lightgbm
 tabulate
+fastapi
+uvicorn

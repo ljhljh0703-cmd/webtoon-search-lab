@@ -52,6 +52,12 @@
 
 `latency.py`: 시험용 질의 66개를 3회씩 돌려 5번 방식으로 상위 10개를 내기까지 중앙값 52ms, p95 81ms (CPU 2코어, 작품 3,012편, 모델 적재 제외).
 
+## 검색 API와 시연
+
+`uvicorn app:app` 을 띄우면 http://localhost:8000 에서 검색 화면을 쓸 수 있습니다. `/search?q=` 는 5번 방식의 상위 10편과 작품마다 잡힌 신호(키워드, 제목, 의미, 태그), 한영 복원, 장르어 확장을 돌려줍니다.
+
+시연 영상: https://ljhljh0703-cmd.github.io/webtoon-search-lab/
+
 ## 구성
 
 - 키워드: BM25(rank_bm25), 제목, 장르, 태그, 줄거리 필드
@@ -92,4 +98,5 @@ python prepare.py     # 데이터 받기와 정리
 python run.py         # 질의마다 채널 점수 계산 (임베딩은 처음 한 번 계산 후 저장)
 python evaluate.py    # 개발용으로 학습, 시험용과 비인기작으로 평가, results.csv와 fails.json
 python latency.py     # 처리 시간 측정
+uvicorn app:app       # 검색 API와 화면
 ```

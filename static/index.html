@@ -1,0 +1,38 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>웹툰 검색</title>
+<style>
+@font-face{font-family:W;src:url(/static/WantedSansVariable.woff2) format('woff2');font-weight:100 900}
+:root{--bg:#f3eee3;--ink:#1d1b18;--sub:#7a7266;--line:#ddd4c3;--teal:#1f6f6a;--red:#c8442c;--card:#fbf8f1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:W,sans-serif}
+.wrap{width:880px;margin:0 auto;padding:44px 0}
+.lab{font:800 15px W;color:var(--red);letter-spacing:.02em;margin:0 0 12px 4px;min-height:20px}
+.q{display:flex;align-items:center;gap:14px;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:18px 22px;box-shadow:4px 4px 0 var(--ink)}
+.q svg{flex:none}.q input{flex:1;border:0;background:none;font:600 26px W;min-width:0;color:var(--ink);outline:none}
+.meta{min-height:34px;margin:18px 2px 8px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:15px;color:var(--sub)}
+.pill{background:var(--teal);color:#fff;border-radius:999px;padding:5px 12px;font-weight:700;font-size:14px}
+.pill.r{background:var(--red)}.ms{margin-left:auto}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:14px;padding:13px 16px;border-bottom:1px solid var(--line);opacity:0;transform:translateY(6px);transition:.25s}
+li.on{opacity:1;transform:none}li:first-child{background:var(--card);border-radius:12px;border:1.5px solid var(--ink)}
+u{text-decoration:none;font-size:13px;font-weight:800;background:var(--red);color:#fff;border-radius:6px;padding:2px 8px;margin-left:10px;vertical-align:3px}
+.n{font:800 22px W;color:var(--sub)}li:first-child .n{color:var(--red)}
+.t b{font-size:20px;font-weight:800;display:block}.t small{font-size:13px;color:var(--sub)}
+.s{display:flex;gap:6px;align-items:center}.s i{font-style:normal;font-size:12.5px;font-weight:700;border:1.5px solid var(--teal);color:var(--teal);border-radius:6px;padding:2px 7px}
+.s em{font-style:normal;font-size:13px;color:var(--sub);width:74px;text-align:right}
+</style></head><body><div class="wrap">
+<div class="lab" id="lab"></div><div class="q"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d1b18" stroke-width="2.6"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><input id="q" autocomplete="off"></div>
+<div class="meta" id="meta"></div><ol id="res"></ol></div>
+<script>
+const qi=document.getElementById('q'),meta=document.getElementById('meta'),res=document.getElementById('res');
+async function run(q,gold){
+  const r=await (await fetch('/search?k=6&q='+encodeURIComponent(q))).json();
+  let m='';
+  if(r.restored) m+=`<span class="pill">한영 복원</span><span>${r.q} → ${r.restored}</span>`;
+  if(r.tags.length) m+=`<span class="pill">장르어 확장</span><span>${r.tags.join(', ')}</span>`;
+  m+=`<span class="ms">${r.ms}ms</span>`; meta.innerHTML=m;
+  res.innerHTML=r.results.map((x,i)=>`<li${x.id===gold?' class="g"':''}><span class="n">${i+1}</span><span class="t"><b>${x.ko||x.romaji}${x.id===gold?'<u>정답</u>':''}</b><small>${x.ko?x.romaji+' | ':''}${x.genres.join(', ')}</small></span><span class="s">${x.signals.map(s=>`<i>${s}</i>`).join('')}<em>인기 ${x.pop_rank}위</em></span></li>`).join('');
+  [...res.children].forEach((li,i)=>setTimeout(()=>li.classList.add('on'),40+i*45));
+  return r;
+}
+window.run=run; window.setLabel=t=>document.getElementById('lab').textContent=t;
+qi.addEventListener('keydown',e=>{if(e.key==='Enter')run(qi.value)});
+</script></body></html>
