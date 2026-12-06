@@ -5,78 +5,90 @@ dev,ko_title,나혼자만레벨업,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_title,나혼자만레벨업,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 dev,ko_title,나혼자만레벨업,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,ko_title,나혼자만레벨업,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_title,나혼렙,1 키워드(BM25),1.0,1.0,1.0
+dev,ko_title,나혼렙,2 제목 보정,0.6309297535714574,0.5,1.0
+dev,ko_title,나혼렙,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_title,나혼렙,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,ko_title,나혼렙,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
+dev,ko_title,나혼렙,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_title,전독시,1 키워드(BM25),0.6309297535714574,0.5,1.0
 dev,ko_title,전독시,2 제목 보정,1.0,1.0,1.0
 dev,ko_title,전독시,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_title,전독시,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 dev,ko_title,전독시,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,ko_title,전독시,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_title,화귀,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_title,화귀,2 제목 보정,1.0,1.0,1.0
-dev,ko_title,화귀,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_title,화귀,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,ko_title,화귀,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_title,화귀,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_title,어공주,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_title,어공주,2 제목 보정,1.0,1.0,1.0
-dev,ko_title,어공주,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_title,어공주,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
-dev,ko_title,어공주,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_title,어공주,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_title,갓오하,1 키워드(BM25),0.3154648767857287,0.125,1.0
-dev,ko_title,갓오하,2 제목 보정,1.0,1.0,1.0
-dev,ko_title,갓오하,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_title,갓오하,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,ko_title,갓오하,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_title,갓오하,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_title,백망되,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_title,백망되,2 제목 보정,1.0,1.0,1.0
+dev,ko_title,백망되,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_title,백망되,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,ko_title,백망되,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_title,백망되,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_title,악역엔딩,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_title,악역엔딩,2 제목 보정,1.0,1.0,1.0
+dev,ko_title,악역엔딩,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_title,악역엔딩,4 결합(RRF: 1+2+3),0.5,0.3333333333333333,1.0
+dev,ko_title,악역엔딩,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_title,악역엔딩,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_title,검술명가,1 키워드(BM25),0.0,0.0,0.0
 dev,ko_title,검술명가,2 제목 보정,1.0,1.0,1.0
 dev,ko_title,검술명가,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_title,검술명가,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 dev,ko_title,검술명가,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,ko_title,검술명가,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_title,4천년 대마도사,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_title,4천년 대마도사,2 제목 보정,1.0,1.0,1.0
-dev,ko_title,4천년 대마도사,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,ko_title,4천년 대마도사,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,ko_title,4천년 대마도사,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_title,4천년 대마도사,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_title,스위트 홈,1 키워드(BM25),0.3333333333333333,0.14285714285714285,1.0
-dev,ko_title,스위트 홈,2 제목 보정,1.0,1.0,1.0
-dev,ko_title,스위트 홈,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,ko_title,스위트 홈,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,ko_title,스위트 홈,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_title,스위트 홈,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_title,멸망이후의세계,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_title,멸망이후의세계,2 제목 보정,1.0,1.0,1.0
-dev,ko_title,멸망이후의세계,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_title,멸망이후의세계,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
-dev,ko_title,멸망이후의세계,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_title,멸망이후의세계,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_title,두번사는랭커,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_title,두번사는랭커,2 제목 보정,1.0,1.0,1.0
+dev,ko_title,두번사는랭커,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_title,두번사는랭커,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
+dev,ko_title,두번사는랭커,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_title,두번사는랭커,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_title,아카데미 살아남기,1 키워드(BM25),0.0,0.0,0.0
 dev,ko_title,아카데미 살아남기,2 제목 보정,1.0,1.0,1.0
 dev,ko_title,아카데미 살아남기,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_title,아카데미 살아남기,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 dev,ko_title,아카데미 살아남기,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,ko_title,아카데미 살아남기,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_title,회귀자 사용 설명서,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_title,회귀자 사용 설명서,2 제목 보정,1.0,1.0,1.0
+dev,ko_title,회귀자 사용 설명서,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_title,회귀자 사용 설명서,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,ko_title,회귀자 사용 설명서,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_title,회귀자 사용 설명서,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_title,악녀 모래시계,1 키워드(BM25),0.0,0.0,0.0
 dev,ko_title,악녀 모래시계,2 제목 보정,1.0,1.0,1.0
 dev,ko_title,악녀 모래시계,3 의미 검색(e5-small),0.3562071871080222,0.16666666666666666,1.0
 dev,ko_title,악녀 모래시계,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 dev,ko_title,악녀 모래시계,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,ko_title,악녀 모래시계,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_title,그악녀를조심하세요,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_title,그악녀를조심하세요,2 제목 보정,1.0,1.0,1.0
+dev,ko_title,그악녀를조심하세요,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_title,그악녀를조심하세요,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,ko_title,그악녀를조심하세요,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_title,그악녀를조심하세요,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_title,공작저로 가야했던 사정,1 키워드(BM25),0.0,0.0,0.0
 dev,ko_title,공작저로 가야했던 사정,2 제목 보정,1.0,1.0,1.0
 dev,ko_title,공작저로 가야했던 사정,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_title,공작저로 가야했던 사정,4 결합(RRF: 1+2+3),0.3154648767857287,0.125,1.0
 dev,ko_title,공작저로 가야했던 사정,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,ko_title,공작저로 가야했던 사정,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_title,광마 회귀,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_title,광마 회귀,2 제목 보정,1.0,1.0,1.0
+dev,ko_title,광마 회귀,3 의미 검색(e5-small),0.3154648767857287,0.125,1.0
+dev,ko_title,광마 회귀,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
+dev,ko_title,광마 회귀,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_title,광마 회귀,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,en_plot,weakest hunter gets a secret system and levels up alone,1 키워드(BM25),0.5,0.3333333333333333,1.0
 dev,en_plot,weakest hunter gets a secret system and levels up alone,2 제목 보정,0.0,0.0,0.0
 dev,en_plot,weakest hunter gets a secret system and levels up alone,3 의미 검색(e5-small),1.0,1.0,1.0
 dev,en_plot,weakest hunter gets a secret system and levels up alone,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 dev,en_plot,weakest hunter gets a secret system and levels up alone,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,en_plot,weakest hunter gets a secret system and levels up alone,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,1 키워드(BM25),0.0,0.0,0.0
+dev,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,2 제목 보정,0.0,0.0,0.0
+dev,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,3 의미 검색(e5-small),0.3333333333333333,0.14285714285714285,1.0
+dev,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,4 결합(RRF: 1+2+3),0.4306765580733931,0.25,1.0
+dev,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,en_plot,sickly disabled boy bullied in high school,1 키워드(BM25),1.0,1.0,1.0
 dev,en_plot,sickly disabled boy bullied in high school,2 제목 보정,0.0,0.0,0.0
 dev,en_plot,sickly disabled boy bullied in high school,3 의미 검색(e5-small),0.4306765580733931,0.25,1.0
@@ -89,30 +101,36 @@ dev,en_plot,hunter with a copy skill who has to die to go back in time,3 의미 
 dev,en_plot,hunter with a copy skill who has to die to go back in time,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 dev,en_plot,hunter with a copy skill who has to die to go back in time,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,en_plot,hunter with a copy skill who has to die to go back in time,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,en_plot,child mercenary comes back to korea and goes to high school,1 키워드(BM25),1.0,1.0,1.0
-dev,en_plot,child mercenary comes back to korea and goes to high school,2 제목 보정,0.0,0.0,0.0
-dev,en_plot,child mercenary comes back to korea and goes to high school,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,en_plot,child mercenary comes back to korea and goes to high school,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
-dev,en_plot,child mercenary comes back to korea and goes to high school,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
-dev,en_plot,child mercenary comes back to korea and goes to high school,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,en_plot,game streamer who is the only person to clear the tower game,1 키워드(BM25),1.0,1.0,1.0
-dev,en_plot,game streamer who is the only person to clear the tower game,2 제목 보정,0.0,0.0,0.0
-dev,en_plot,game streamer who is the only person to clear the tower game,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,en_plot,game streamer who is the only person to clear the tower game,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
-dev,en_plot,game streamer who is the only person to clear the tower game,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,en_plot,game streamer who is the only person to clear the tower game,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,en_plot,engineering student wakes up as a lazy noble and develops his land,1 키워드(BM25),1.0,1.0,1.0
+dev,en_plot,engineering student wakes up as a lazy noble and develops his land,2 제목 보정,0.0,0.0,0.0
+dev,en_plot,engineering student wakes up as a lazy noble and develops his land,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,en_plot,engineering student wakes up as a lazy noble and develops his land,4 결합(RRF: 1+2+3),0.5,0.3333333333333333,1.0
+dev,en_plot,engineering student wakes up as a lazy noble and develops his land,5 결합 + 질의 해석,0.5,0.3333333333333333,1.0
+dev,en_plot,engineering student wakes up as a lazy noble and develops his land,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,en_plot,his twin brother died in the tower and left a pocket watch,1 키워드(BM25),1.0,1.0,1.0
+dev,en_plot,his twin brother died in the tower and left a pocket watch,2 제목 보정,0.0,0.0,0.0
+dev,en_plot,his twin brother died in the tower and left a pocket watch,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,en_plot,his twin brother died in the tower and left a pocket watch,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,en_plot,his twin brother died in the tower and left a pocket watch,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,en_plot,his twin brother died in the tower and left a pocket watch,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,en_plot,ugly loner wakes up in a tall handsome body,1 키워드(BM25),1.0,1.0,1.0
 dev,en_plot,ugly loner wakes up in a tall handsome body,2 제목 보정,0.0,0.0,0.0
 dev,en_plot,ugly loner wakes up in a tall handsome body,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,en_plot,ugly loner wakes up in a tall handsome body,4 결합(RRF: 1+2+3),0.5,0.3333333333333333,1.0
 dev,en_plot,ugly loner wakes up in a tall handsome body,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,en_plot,ugly loner wakes up in a tall handsome body,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,1 키워드(BM25),1.0,1.0,1.0
-dev,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,2 제목 보정,0.0,0.0,0.0
-dev,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
-dev,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
-dev,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,en_plot,straight A student council president joins a cycling crew,1 키워드(BM25),1.0,1.0,1.0
+dev,en_plot,straight A student council president joins a cycling crew,2 제목 보정,0.0,0.0,0.0
+dev,en_plot,straight A student council president joins a cycling crew,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,en_plot,straight A student council president joins a cycling crew,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,en_plot,straight A student council president joins a cycling crew,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
+dev,en_plot,straight A student council president joins a cycling crew,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,en_plot,reader becomes a minor villain in a novel who gets beaten up,1 키워드(BM25),0.38685280723454163,0.2,1.0
+dev,en_plot,reader becomes a minor villain in a novel who gets beaten up,2 제목 보정,0.0,0.0,0.0
+dev,en_plot,reader becomes a minor villain in a novel who gets beaten up,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,en_plot,reader becomes a minor villain in a novel who gets beaten up,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
+dev,en_plot,reader becomes a minor villain in a novel who gets beaten up,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,en_plot,reader becomes a minor villain in a novel who gets beaten up,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,en_plot,banished youngest son of a sword clan gets a second chance,1 키워드(BM25),0.4306765580733931,0.25,1.0
 dev,en_plot,banished youngest son of a sword clan gets a second chance,2 제목 보정,0.0,0.0,0.0
 dev,en_plot,banished youngest son of a sword clan gets a second chance,3 의미 검색(e5-small),1.0,1.0,1.0
@@ -131,72 +149,54 @@ dev,en_plot,unlucky VR gamer gets a legendary blacksmith class,3 의미 검색(e
 dev,en_plot,unlucky VR gamer gets a legendary blacksmith class,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 dev,en_plot,unlucky VR gamer gets a legendary blacksmith class,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,en_plot,unlucky VR gamer gets a legendary blacksmith class,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,en_plot,tomb raider betrayed by his employer gets another chance,1 키워드(BM25),1.0,1.0,1.0
-dev,en_plot,tomb raider betrayed by his employer gets another chance,2 제목 보정,0.0,0.0,0.0
-dev,en_plot,tomb raider betrayed by his employer gets another chance,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,en_plot,tomb raider betrayed by his employer gets another chance,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,en_plot,tomb raider betrayed by his employer gets another chance,5 결합 + 질의 해석,0.4306765580733931,0.25,1.0
-dev,en_plot,tomb raider betrayed by his employer gets another chance,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,en_plot,noble vampire wakes up after 820 years and attends high school,1 키워드(BM25),0.6309297535714574,0.5,1.0
+dev,en_plot,noble vampire wakes up after 820 years and attends high school,2 제목 보정,0.5,0.3333333333333333,1.0
+dev,en_plot,noble vampire wakes up after 820 years and attends high school,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
+dev,en_plot,noble vampire wakes up after 820 years and attends high school,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,en_plot,noble vampire wakes up after 820 years and attends high school,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,en_plot,noble vampire wakes up after 820 years and attends high school,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_plot,소설 결말을 아는 유일한 독자가 멸망한 세상에서 살아남는 이야기,1 키워드(BM25),0.6309297535714574,0.5,1.0
 dev,ko_plot,소설 결말을 아는 유일한 독자가 멸망한 세상에서 살아남는 이야기,2 제목 보정,0.3154648767857287,0.125,1.0
 dev,ko_plot,소설 결말을 아는 유일한 독자가 멸망한 세상에서 살아남는 이야기,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_plot,소설 결말을 아는 유일한 독자가 멸망한 세상에서 살아남는 이야기,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 dev,ko_plot,소설 결말을 아는 유일한 독자가 멸망한 세상에서 살아남는 이야기,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
 dev,ko_plot,소설 결말을 아는 유일한 독자가 멸망한 세상에서 살아남는 이야기,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,1 키워드(BM25),0.3333333333333333,0.14285714285714285,1.0
-dev,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,2 제목 보정,1.0,1.0,1.0
-dev,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,1 키워드(BM25),0.3010299956639812,0.1111111111111111,1.0
-dev,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,2 제목 보정,1.0,1.0,1.0
-dev,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,1 키워드(BM25),0.2890648263178878,0.1,1.0
+dev,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,2 제목 보정,0.5,0.3333333333333333,1.0
+dev,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
+dev,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_plot,못생긴 애가 잘생긴 몸으로 깨어나는 웹툰,1 키워드(BM25),0.0,0.0,0.0
 dev,ko_plot,못생긴 애가 잘생긴 몸으로 깨어나는 웹툰,2 제목 보정,0.0,0.0,0.0
 dev,ko_plot,못생긴 애가 잘생긴 몸으로 깨어나는 웹툰,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_plot,못생긴 애가 잘생긴 몸으로 깨어나는 웹툰,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 dev,ko_plot,못생긴 애가 잘생긴 몸으로 깨어나는 웹툰,5 결합 + 질의 해석,0.0,0.0,0.0
 dev,ko_plot,못생긴 애가 잘생긴 몸으로 깨어나는 웹툰,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,2 제목 보정,0.5,0.3333333333333333,1.0
-dev,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
-dev,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,5 결합 + 질의 해석,0.3333333333333333,0.14285714285714285,1.0
-dev,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_plot,권투 천재 나오는 웹툰,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_plot,권투 천재 나오는 웹툰,2 제목 보정,0.0,0.0,0.0
-dev,ko_plot,권투 천재 나오는 웹툰,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_plot,권투 천재 나오는 웹툰,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-dev,ko_plot,권투 천재 나오는 웹툰,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_plot,권투 천재 나오는 웹툰,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,2 제목 보정,1.0,1.0,1.0
-dev,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_plot,아빠 손에 처형당하는 공주로 빙의,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_plot,아빠 손에 처형당하는 공주로 빙의,2 제목 보정,0.3333333333333333,0.14285714285714285,1.0
-dev,ko_plot,아빠 손에 처형당하는 공주로 빙의,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_plot,아빠 손에 처형당하는 공주로 빙의,4 결합(RRF: 1+2+3),0.2890648263178878,0.1,1.0
-dev,ko_plot,아빠 손에 처형당하는 공주로 빙의,5 결합 + 질의 해석,0.5,0.3333333333333333,1.0
-dev,ko_plot,아빠 손에 처형당하는 공주로 빙의,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,2 제목 보정,0.0,0.0,0.0
+dev,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+dev,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,5 결합 + 질의 해석,0.0,0.0,0.0
+dev,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,2 제목 보정,0.3562071871080222,0.16666666666666666,1.0
+dev,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_plot,VR 게임에서 전설 대장장이 직업 얻는 이야기,1 키워드(BM25),0.0,0.0,0.0
 dev,ko_plot,VR 게임에서 전설 대장장이 직업 얻는 이야기,2 제목 보정,0.0,0.0,0.0
 dev,ko_plot,VR 게임에서 전설 대장장이 직업 얻는 이야기,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,ko_plot,VR 게임에서 전설 대장장이 직업 얻는 이야기,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 dev,ko_plot,VR 게임에서 전설 대장장이 직업 얻는 이야기,5 결합 + 질의 해석,0.4306765580733931,0.25,1.0
 dev,ko_plot,VR 게임에서 전설 대장장이 직업 얻는 이야기,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,1 키워드(BM25),0.0,0.0,0.0
-dev,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,2 제목 보정,1.0,1.0,1.0
-dev,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-dev,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
-dev,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,1 키워드(BM25),0.0,0.0,0.0
+dev,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,2 제목 보정,0.0,0.0,0.0
+dev,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+dev,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,5 결합 + 질의 해석,0.0,0.0,0.0
+dev,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,ko_genre,회귀 무협,1 키워드(BM25),0.42081844800615115,0.3333333333333333,0.3
 dev,ko_genre,회귀 무협,2 제목 보정,0.40040145078122547,0.5,0.2
 dev,ko_genre,회귀 무협,3 의미 검색(e5-small),0.27614252845438375,1.0,0.1
@@ -275,30 +275,30 @@ dev,romaji_typo,na honjamanlevel up,3 의미 검색(e5-small),1.0,1.0,1.0
 dev,romaji_typo,na honjamanlevel up,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 dev,romaji_typo,na honjamanlevel up,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,romaji_typo,na honjamanlevel up,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,romaji_typo,sinuitap,1 키워드(BM25),0.5,0.3333333333333333,1.0
-dev,romaji_typo,sinuitap,2 제목 보정,1.0,1.0,1.0
-dev,romaji_typo,sinuitap,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
-dev,romaji_typo,sinuitap,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,romaji_typo,sinuitap,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,romaji_typo,sinuitap,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,romaji_typo,spuyeongseon,1 키워드(BM25),0.38685280723454163,0.2,1.0
-dev,romaji_typo,spuyeongseon,2 제목 보정,1.0,1.0,1.0
-dev,romaji_typo,spuyeongseon,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,romaji_typo,spuyeongseon,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,romaji_typo,spuyeongseon,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,romaji_typo,spuyeongseon,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,romaji_typo,swet home,1 키워드(BM25),0.5,0.3333333333333333,1.0
-dev,romaji_typo,swet home,2 제목 보정,1.0,1.0,1.0
-dev,romaji_typo,swet home,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,romaji_typo,swet home,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,romaji_typo,swet home,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,romaji_typo,swet home,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,romaji_typo,iphagyongbyeong,1 키워드(BM25),1.0,1.0,1.0
-dev,romaji_typo,iphagyongbyeong,2 제목 보정,1.0,1.0,1.0
-dev,romaji_typo,iphagyongbyeong,3 의미 검색(e5-small),1.0,1.0,1.0
-dev,romaji_typo,iphagyongbyeong,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,romaji_typo,iphagyongbyeong,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,romaji_typo,iphagyongbyeong,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,romaji_typo,jeonjjieok dokja sijeom,1 키워드(BM25),1.0,1.0,1.0
+dev,romaji_typo,jeonjjieok dokja sijeom,2 제목 보정,1.0,1.0,1.0
+dev,romaji_typo,jeonjjieok dokja sijeom,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,romaji_typo,jeonjjieok dokja sijeom,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,romaji_typo,jeonjjieok dokja sijeom,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,romaji_typo,jeonjjieok dokja sijeom,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,romaji_typo,hureasik,1 키워드(BM25),0.4306765580733931,0.25,1.0
+dev,romaji_typo,hureasik,2 제목 보정,1.0,1.0,1.0
+dev,romaji_typo,hureasik,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,romaji_typo,hureasik,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,romaji_typo,hureasik,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,romaji_typo,hureasik,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,romaji_typo,sss-geupjugeoyasaneunhunter,1 키워드(BM25),0.3010299956639812,0.1111111111111111,1.0
+dev,romaji_typo,sss-geupjugeoyasaneunhunter,2 제목 보정,1.0,1.0,1.0
+dev,romaji_typo,sss-geupjugeoyasaneunhunter,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,romaji_typo,sss-geupjugeoyasaneunhunter,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,romaji_typo,sss-geupjugeoyasaneunhunter,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,romaji_typo,sss-geupjugeoyasaneunhunter,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,romaji_typo,yeokdaegeum yeongj seolgyesa,1 키워드(BM25),1.0,1.0,1.0
+dev,romaji_typo,yeokdaegeum yeongj seolgyesa,2 제목 보정,1.0,1.0,1.0
+dev,romaji_typo,yeokdaegeum yeongj seolgyesa,3 의미 검색(e5-small),0.5,0.3333333333333333,1.0
+dev,romaji_typo,yeokdaegeum yeongj seolgyesa,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,romaji_typo,yeokdaegeum yeongj seolgyesa,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,romaji_typo,yeokdaegeum yeongj seolgyesa,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,romaji_typo,gwihwanajui mabeobeun teukbyeolhaeya hamnida,1 키워드(BM25),1.0,1.0,1.0
 dev,romaji_typo,gwihwanajui mabeobeun teukbyeolhaeya hamnida,2 제목 보정,1.0,1.0,1.0
 dev,romaji_typo,gwihwanajui mabeobeun teukbyeolhaeya hamnida,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
@@ -317,24 +317,24 @@ dev,romaji_typo,oemojisangjuui,3 의미 검색(e5-small),0.3333333333333333,0.14
 dev,romaji_typo,oemojisangjuui,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 dev,romaji_typo,oemojisangjuui,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,romaji_typo,oemojisangjuui,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,romaji_typo,elceeed,1 키워드(BM25),0.0,0.0,0.0
-dev,romaji_typo,elceeed,2 제목 보정,1.0,1.0,1.0
-dev,romaji_typo,elceeed,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,romaji_typo,elceeed,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-dev,romaji_typo,elceeed,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,romaji_typo,elceeed,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,romaji_typo,wind breaer,1 키워드(BM25),0.3154648767857287,0.125,1.0
+dev,romaji_typo,wind breaer,2 제목 보정,1.0,1.0,1.0
+dev,romaji_typo,wind breaer,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,romaji_typo,wind breaer,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,romaji_typo,wind breaer,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,romaji_typo,wind breaer,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,romaji_typo,bakjakgaui mangnaniga doeeotda,1 키워드(BM25),1.0,1.0,1.0
 dev,romaji_typo,bakjakgaui mangnaniga doeeotda,2 제목 보정,1.0,1.0,1.0
 dev,romaji_typo,bakjakgaui mangnaniga doeeotda,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,romaji_typo,bakjakgaui mangnaniga doeeotda,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 dev,romaji_typo,bakjakgaui mangnaniga doeeotda,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,romaji_typo,bakjakgaui mangnaniga doeeotda,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,romaji_typo,myeolmangihuuisegye,1 키워드(BM25),0.0,0.0,0.0
-dev,romaji_typo,myeolmangihuuisegye,2 제목 보정,1.0,1.0,1.0
-dev,romaji_typo,myeolmangihuuisegye,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,romaji_typo,myeolmangihuuisegye,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
-dev,romaji_typo,myeolmangihuuisegye,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,romaji_typo,myeolmangihuuisegye,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,romaji_typo,the breker,1 키워드(BM25),0.0,0.0,0.0
+dev,romaji_typo,the breker,2 제목 보정,1.0,1.0,1.0
+dev,romaji_typo,the breker,3 의미 검색(e5-small),1.0,1.0,1.0
+dev,romaji_typo,the breker,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+dev,romaji_typo,the breker,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,romaji_typo,the breker,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,romaji_typo,geomsulmyeongg amangnaeadeul,1 키워드(BM25),0.0,0.0,0.0
 dev,romaji_typo,geomsulmyeongg amangnaeadeul,2 제목 보정,1.0,1.0,1.0
 dev,romaji_typo,geomsulmyeongg amangnaeadeul,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
@@ -353,12 +353,12 @@ dev,hanyoung,shqmffptm,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,hanyoung,shqmffptm,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 dev,hanyoung,shqmffptm,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,hanyoung,shqmffptm,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,hanyoung,ehrnfdhkd,1 키워드(BM25),0.0,0.0,0.0
-dev,hanyoung,ehrnfdhkd,2 제목 보정,0.0,0.0,0.0
-dev,hanyoung,ehrnfdhkd,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,hanyoung,ehrnfdhkd,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-dev,hanyoung,ehrnfdhkd,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,hanyoung,ehrnfdhkd,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,hanyoung,fpqpfdjqahtgksmsvmffpdldj,1 키워드(BM25),0.0,0.0,0.0
+dev,hanyoung,fpqpfdjqahtgksmsvmffpdldj,2 제목 보정,0.0,0.0,0.0
+dev,hanyoung,fpqpfdjqahtgksmsvmffpdldj,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,hanyoung,fpqpfdjqahtgksmsvmffpdldj,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+dev,hanyoung,fpqpfdjqahtgksmsvmffpdldj,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,hanyoung,fpqpfdjqahtgksmsvmffpdldj,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,hanyoung,dlrPrjadhkdtodwhsrl,1 키워드(BM25),0.0,0.0,0.0
 dev,hanyoung,dlrPrjadhkdtodwhsrl,2 제목 보정,0.0,0.0,0.0
 dev,hanyoung,dlrPrjadhkdtodwhsrl,3 의미 검색(e5-small),0.0,0.0,0.0
@@ -371,114 +371,108 @@ dev,hanyoung,aksfpqduddndslaRptjrnlghksgktlsek,3 의미 검색(e5-small),0.0,0.0
 dev,hanyoung,aksfpqduddndslaRptjrnlghksgktlsek,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 dev,hanyoung,aksfpqduddndslaRptjrnlghksgktlsek,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,hanyoung,aksfpqduddndslaRptjrnlghksgktlsek,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,hanyoung,akssusaksdprnlghksgksvmffpdldj,1 키워드(BM25),0.0,0.0,0.0
-dev,hanyoung,akssusaksdprnlghksgksvmffpdldj,2 제목 보정,0.0,0.0,0.0
-dev,hanyoung,akssusaksdprnlghksgksvmffpdldj,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,hanyoung,akssusaksdprnlghksgksvmffpdldj,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-dev,hanyoung,akssusaksdprnlghksgksvmffpdldj,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,hanyoung,akssusaksdprnlghksgksvmffpdldj,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,hanyoung,Tkdnaehrgkr,1 키워드(BM25),0.0,0.0,0.0
-dev,hanyoung,Tkdnaehrgkr,2 제목 보정,0.0,0.0,0.0
-dev,hanyoung,Tkdnaehrgkr,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,hanyoung,Tkdnaehrgkr,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-dev,hanyoung,Tkdnaehrgkr,5 결합 + 질의 해석,1.0,1.0,1.0
-dev,hanyoung,Tkdnaehrgkr,6 학습 순위(LambdaMART),1.0,1.0,1.0
-dev,hanyoung,8zmffotmakqjqtkdmlghlrnl,1 키워드(BM25),0.0,0.0,0.0
-dev,hanyoung,8zmffotmakqjqtkdmlghlrnl,2 제목 보정,0.0,0.0,0.0
-dev,hanyoung,8zmffotmakqjqtkdmlghlrnl,3 의미 검색(e5-small),0.0,0.0,0.0
-dev,hanyoung,8zmffotmakqjqtkdmlghlrnl,4 결합(RRF: 1+2+3),0.38685280723454163,0.2,1.0
-dev,hanyoung,8zmffotmakqjqtkdmlghlrnl,5 결합 + 질의 해석,0.2890648263178878,0.1,1.0
-dev,hanyoung,8zmffotmakqjqtkdmlghlrnl,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,1 키워드(BM25),0.0,0.0,0.0
+dev,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,2 제목 보정,0.0,0.0,0.0
+dev,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+dev,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,hanyoung,tlsrhkgkaRpfpqpfdjq,1 키워드(BM25),0.0,0.0,0.0
+dev,hanyoung,tlsrhkgkaRpfpqpfdjq,2 제목 보정,0.0,0.0,0.0
+dev,hanyoung,tlsrhkgkaRpfpqpfdjq,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,hanyoung,tlsrhkgkaRpfpqpfdjq,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+dev,hanyoung,tlsrhkgkaRpfpqpfdjq,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,hanyoung,tlsrhkgkaRpfpqpfdjq,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,hanyoung,rmdkrsufmfwhtlagktpdy,1 키워드(BM25),0.0,0.0,0.0
+dev,hanyoung,rmdkrsufmfwhtlagktpdy,2 제목 보정,0.0,0.0,0.0
+dev,hanyoung,rmdkrsufmfwhtlagktpdy,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,hanyoung,rmdkrsufmfwhtlagktpdy,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+dev,hanyoung,rmdkrsufmfwhtlagktpdy,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,hanyoung,rmdkrsufmfwhtlagktpdy,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,hanyoung,thtjfthrdprtmxmfk,1 키워드(BM25),0.0,0.0,0.0
 dev,hanyoung,thtjfthrdprtmxmfk,2 제목 보정,0.0,0.0,0.0
 dev,hanyoung,thtjfthrdprtmxmfk,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,hanyoung,thtjfthrdprtmxmfk,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 dev,hanyoung,thtjfthrdprtmxmfk,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,hanyoung,thtjfthrdprtmxmfk,6 학습 순위(LambdaMART),1.0,1.0,1.0
+dev,hanyoung,djWjekqhslcjstoddusqns,1 키워드(BM25),0.0,0.0,0.0
+dev,hanyoung,djWjekqhslcjstoddusqns,2 제목 보정,0.0,0.0,0.0
+dev,hanyoung,djWjekqhslcjstoddusqns,3 의미 검색(e5-small),0.0,0.0,0.0
+dev,hanyoung,djWjekqhslcjstoddusqns,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+dev,hanyoung,djWjekqhslcjstoddusqns,5 결합 + 질의 해석,1.0,1.0,1.0
+dev,hanyoung,djWjekqhslcjstoddusqns,6 학습 순위(LambdaMART),1.0,1.0,1.0
 dev,hanyoung,dkzkepalcjswozkfwkqdl,1 키워드(BM25),0.0,0.0,0.0
 dev,hanyoung,dkzkepalcjswozkfwkqdl,2 제목 보정,0.0,0.0,0.0
 dev,hanyoung,dkzkepalcjswozkfwkqdl,3 의미 검색(e5-small),0.0,0.0,0.0
 dev,hanyoung,dkzkepalcjswozkfwkqdl,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 dev,hanyoung,dkzkepalcjswozkfwkqdl,5 결합 + 질의 해석,1.0,1.0,1.0
 dev,hanyoung,dkzkepalcjswozkfwkqdl,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_title,나혼렙,1 키워드(BM25),1.0,1.0,1.0
-test,ko_title,나혼렙,2 제목 보정,0.6309297535714574,0.5,1.0
-test,ko_title,나혼렙,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_title,나혼렙,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_title,나혼렙,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
-test,ko_title,나혼렙,6 학습 순위(LambdaMART),0.6309297535714574,0.5,1.0
 test,ko_title,신탑,1 키워드(BM25),0.5,0.3333333333333333,1.0
 test,ko_title,신탑,2 제목 보정,1.0,1.0,1.0
 test,ko_title,신탑,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_title,신탑,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 test,ko_title,신탑,5 결합 + 질의 해석,1.0,1.0,1.0
 test,ko_title,신탑,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_title,백망되,1 키워드(BM25),0.0,0.0,0.0
-test,ko_title,백망되,2 제목 보정,1.0,1.0,1.0
-test,ko_title,백망되,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_title,백망되,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_title,백망되,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_title,백망되,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_title,악역엔딩,1 키워드(BM25),0.0,0.0,0.0
-test,ko_title,악역엔딩,2 제목 보정,1.0,1.0,1.0
-test,ko_title,악역엔딩,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_title,악역엔딩,4 결합(RRF: 1+2+3),0.5,0.3333333333333333,1.0
-test,ko_title,악역엔딩,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_title,악역엔딩,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_title,화귀,1 키워드(BM25),0.0,0.0,0.0
+test,ko_title,화귀,2 제목 보정,1.0,1.0,1.0
+test,ko_title,화귀,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_title,화귀,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,ko_title,화귀,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_title,화귀,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_title,어공주,1 키워드(BM25),0.0,0.0,0.0
+test,ko_title,어공주,2 제목 보정,1.0,1.0,1.0
+test,ko_title,어공주,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_title,어공주,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
+test,ko_title,어공주,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_title,어공주,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_title,갓오하,1 키워드(BM25),0.3154648767857287,0.125,1.0
+test,ko_title,갓오하,2 제목 보정,1.0,1.0,1.0
+test,ko_title,갓오하,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_title,갓오하,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,ko_title,갓오하,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_title,갓오하,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,ko_title,철혈검가,1 키워드(BM25),0.0,0.0,0.0
 test,ko_title,철혈검가,2 제목 보정,1.0,1.0,1.0
 test,ko_title,철혈검가,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_title,철혈검가,4 결합(RRF: 1+2+3),0.4306765580733931,0.25,1.0
 test,ko_title,철혈검가,5 결합 + 질의 해석,1.0,1.0,1.0
 test,ko_title,철혈검가,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_title,두번사는랭커,1 키워드(BM25),0.0,0.0,0.0
-test,ko_title,두번사는랭커,2 제목 보정,1.0,1.0,1.0
-test,ko_title,두번사는랭커,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_title,두번사는랭커,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
-test,ko_title,두번사는랭커,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_title,두번사는랭커,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_title,4천년 대마도사,1 키워드(BM25),0.0,0.0,0.0
+test,ko_title,4천년 대마도사,2 제목 보정,1.0,1.0,1.0
+test,ko_title,4천년 대마도사,3 의미 검색(e5-small),1.0,1.0,1.0
+test,ko_title,4천년 대마도사,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,ko_title,4천년 대마도사,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_title,4천년 대마도사,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,ko_title,만렙뉴비,1 키워드(BM25),0.0,0.0,0.0
 test,ko_title,만렙뉴비,2 제목 보정,1.0,1.0,1.0
 test,ko_title,만렙뉴비,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_title,만렙뉴비,4 결합(RRF: 1+2+3),0.4306765580733931,0.25,1.0
 test,ko_title,만렙뉴비,5 결합 + 질의 해석,1.0,1.0,1.0
 test,ko_title,만렙뉴비,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_title,스위트 홈,1 키워드(BM25),0.3333333333333333,0.14285714285714285,1.0
+test,ko_title,스위트 홈,2 제목 보정,1.0,1.0,1.0
+test,ko_title,스위트 홈,3 의미 검색(e5-small),1.0,1.0,1.0
+test,ko_title,스위트 홈,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,ko_title,스위트 홈,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_title,스위트 홈,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,ko_title,싸움 독학,1 키워드(BM25),0.0,0.0,0.0
 test,ko_title,싸움 독학,2 제목 보정,1.0,1.0,1.0
 test,ko_title,싸움 독학,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_title,싸움 독학,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 test,ko_title,싸움 독학,5 결합 + 질의 해석,1.0,1.0,1.0
 test,ko_title,싸움 독학,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_title,멸망이후의세계,1 키워드(BM25),0.0,0.0,0.0
+test,ko_title,멸망이후의세계,2 제목 보정,1.0,1.0,1.0
+test,ko_title,멸망이후의세계,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_title,멸망이후의세계,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
+test,ko_title,멸망이후의세계,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_title,멸망이후의세계,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,ko_title,튜토리얼탑 고인물,1 키워드(BM25),0.0,0.0,0.0
 test,ko_title,튜토리얼탑 고인물,2 제목 보정,1.0,1.0,1.0
 test,ko_title,튜토리얼탑 고인물,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_title,튜토리얼탑 고인물,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
 test,ko_title,튜토리얼탑 고인물,5 결합 + 질의 해석,1.0,1.0,1.0
 test,ko_title,튜토리얼탑 고인물,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_title,회귀자 사용 설명서,1 키워드(BM25),0.0,0.0,0.0
-test,ko_title,회귀자 사용 설명서,2 제목 보정,1.0,1.0,1.0
-test,ko_title,회귀자 사용 설명서,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_title,회귀자 사용 설명서,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_title,회귀자 사용 설명서,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_title,회귀자 사용 설명서,6 학습 순위(LambdaMART),0.0,0.0,0.0
-test,ko_title,그악녀를조심하세요,1 키워드(BM25),0.0,0.0,0.0
-test,ko_title,그악녀를조심하세요,2 제목 보정,1.0,1.0,1.0
-test,ko_title,그악녀를조심하세요,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_title,그악녀를조심하세요,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_title,그악녀를조심하세요,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_title,그악녀를조심하세요,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_title,광마 회귀,1 키워드(BM25),0.0,0.0,0.0
-test,ko_title,광마 회귀,2 제목 보정,1.0,1.0,1.0
-test,ko_title,광마 회귀,3 의미 검색(e5-small),0.3154648767857287,0.125,1.0
-test,ko_title,광마 회귀,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
-test,ko_title,광마 회귀,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_title,광마 회귀,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,1 키워드(BM25),0.0,0.0,0.0
-test,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,2 제목 보정,0.0,0.0,0.0
-test,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,3 의미 검색(e5-small),0.3333333333333333,0.14285714285714285,1.0
-test,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,4 결합(RRF: 1+2+3),0.4306765580733931,0.25,1.0
-test,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,5 결합 + 질의 해석,1.0,1.0,1.0
-test,en_plot,guy whose favorite web novel comes true and he is the only one who knows the ending,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,en_plot,a boy and a girl alone after the world ended keep walking,1 키워드(BM25),1.0,1.0,1.0
 test,en_plot,a boy and a girl alone after the world ended keep walking,2 제목 보정,0.0,0.0,0.0
 test,en_plot,a boy and a girl alone after the world ended keep walking,3 의미 검색(e5-small),0.0,0.0,0.0
@@ -490,31 +484,25 @@ test,en_plot,teenager stuck in an apartment while residents turn into monsters,2
 test,en_plot,teenager stuck in an apartment while residents turn into monsters,3 의미 검색(e5-small),0.0,0.0,0.0
 test,en_plot,teenager stuck in an apartment while residents turn into monsters,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 test,en_plot,teenager stuck in an apartment while residents turn into monsters,5 결합 + 질의 해석,0.2890648263178878,0.1,1.0
-test,en_plot,teenager stuck in an apartment while residents turn into monsters,6 학습 순위(LambdaMART),0.0,0.0,0.0
-test,en_plot,engineering student wakes up as a lazy noble and develops his land,1 키워드(BM25),1.0,1.0,1.0
-test,en_plot,engineering student wakes up as a lazy noble and develops his land,2 제목 보정,0.0,0.0,0.0
-test,en_plot,engineering student wakes up as a lazy noble and develops his land,3 의미 검색(e5-small),1.0,1.0,1.0
-test,en_plot,engineering student wakes up as a lazy noble and develops his land,4 결합(RRF: 1+2+3),0.5,0.3333333333333333,1.0
-test,en_plot,engineering student wakes up as a lazy noble and develops his land,5 결합 + 질의 해석,0.5,0.3333333333333333,1.0
-test,en_plot,engineering student wakes up as a lazy noble and develops his land,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,en_plot,his twin brother died in the tower and left a pocket watch,1 키워드(BM25),1.0,1.0,1.0
-test,en_plot,his twin brother died in the tower and left a pocket watch,2 제목 보정,0.0,0.0,0.0
-test,en_plot,his twin brother died in the tower and left a pocket watch,3 의미 검색(e5-small),1.0,1.0,1.0
-test,en_plot,his twin brother died in the tower and left a pocket watch,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,en_plot,his twin brother died in the tower and left a pocket watch,5 결합 + 질의 해석,1.0,1.0,1.0
-test,en_plot,his twin brother died in the tower and left a pocket watch,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,en_plot,straight A student council president joins a cycling crew,1 키워드(BM25),1.0,1.0,1.0
-test,en_plot,straight A student council president joins a cycling crew,2 제목 보정,0.0,0.0,0.0
-test,en_plot,straight A student council president joins a cycling crew,3 의미 검색(e5-small),1.0,1.0,1.0
-test,en_plot,straight A student council president joins a cycling crew,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,en_plot,straight A student council president joins a cycling crew,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
-test,en_plot,straight A student council president joins a cycling crew,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,en_plot,reader becomes a minor villain in a novel who gets beaten up,1 키워드(BM25),0.38685280723454163,0.2,1.0
-test,en_plot,reader becomes a minor villain in a novel who gets beaten up,2 제목 보정,0.0,0.0,0.0
-test,en_plot,reader becomes a minor villain in a novel who gets beaten up,3 의미 검색(e5-small),0.0,0.0,0.0
-test,en_plot,reader becomes a minor villain in a novel who gets beaten up,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
-test,en_plot,reader becomes a minor villain in a novel who gets beaten up,5 결합 + 질의 해석,1.0,1.0,1.0
-test,en_plot,reader becomes a minor villain in a novel who gets beaten up,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,en_plot,teenager stuck in an apartment while residents turn into monsters,6 학습 순위(LambdaMART),0.5,0.3333333333333333,1.0
+test,en_plot,child mercenary comes back to korea and goes to high school,1 키워드(BM25),1.0,1.0,1.0
+test,en_plot,child mercenary comes back to korea and goes to high school,2 제목 보정,0.0,0.0,0.0
+test,en_plot,child mercenary comes back to korea and goes to high school,3 의미 검색(e5-small),1.0,1.0,1.0
+test,en_plot,child mercenary comes back to korea and goes to high school,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
+test,en_plot,child mercenary comes back to korea and goes to high school,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
+test,en_plot,child mercenary comes back to korea and goes to high school,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,en_plot,game streamer who is the only person to clear the tower game,1 키워드(BM25),1.0,1.0,1.0
+test,en_plot,game streamer who is the only person to clear the tower game,2 제목 보정,0.0,0.0,0.0
+test,en_plot,game streamer who is the only person to clear the tower game,3 의미 검색(e5-small),1.0,1.0,1.0
+test,en_plot,game streamer who is the only person to clear the tower game,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
+test,en_plot,game streamer who is the only person to clear the tower game,5 결합 + 질의 해석,1.0,1.0,1.0
+test,en_plot,game streamer who is the only person to clear the tower game,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,1 키워드(BM25),1.0,1.0,1.0
+test,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,2 제목 보정,0.0,0.0,0.0
+test,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
+test,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
+test,en_plot,kid with cat-like reflexes and a secret agent stuck in a cat body,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,en_plot,mount hua swordsman wakes up a hundred years after fighting the demonic cult,1 키워드(BM25),1.0,1.0,1.0
 test,en_plot,mount hua swordsman wakes up a hundred years after fighting the demonic cult,2 제목 보정,0.0,0.0,0.0
 test,en_plot,mount hua swordsman wakes up a hundred years after fighting the demonic cult,3 의미 검색(e5-small),1.0,1.0,1.0
@@ -527,12 +515,12 @@ test,en_plot,princess who gets executed by her own father in a novel,3 의미 �
 test,en_plot,princess who gets executed by her own father in a novel,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
 test,en_plot,princess who gets executed by her own father in a novel,5 결합 + 질의 해석,1.0,1.0,1.0
 test,en_plot,princess who gets executed by her own father in a novel,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,en_plot,noble vampire wakes up after 820 years and attends high school,1 키워드(BM25),0.6309297535714574,0.5,1.0
-test,en_plot,noble vampire wakes up after 820 years and attends high school,2 제목 보정,0.5,0.3333333333333333,1.0
-test,en_plot,noble vampire wakes up after 820 years and attends high school,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
-test,en_plot,noble vampire wakes up after 820 years and attends high school,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,en_plot,noble vampire wakes up after 820 years and attends high school,5 결합 + 질의 해석,1.0,1.0,1.0
-test,en_plot,noble vampire wakes up after 820 years and attends high school,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,en_plot,tomb raider betrayed by his employer gets another chance,1 키워드(BM25),1.0,1.0,1.0
+test,en_plot,tomb raider betrayed by his employer gets another chance,2 제목 보정,0.0,0.0,0.0
+test,en_plot,tomb raider betrayed by his employer gets another chance,3 의미 검색(e5-small),1.0,1.0,1.0
+test,en_plot,tomb raider betrayed by his employer gets another chance,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,en_plot,tomb raider betrayed by his employer gets another chance,5 결합 + 질의 해석,0.4306765580733931,0.25,1.0
+test,en_plot,tomb raider betrayed by his employer gets another chance,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,en_plot,skeleton soldier who served a succubus relives his death,1 키워드(BM25),1.0,1.0,1.0
 test,en_plot,skeleton soldier who served a succubus relives his death,2 제목 보정,0.0,0.0,0.0
 test,en_plot,skeleton soldier who served a succubus relives his death,3 의미 검색(e5-small),1.0,1.0,1.0
@@ -543,61 +531,79 @@ test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,1 �
 test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,2 제목 보정,1.0,1.0,1.0
 test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,4 결합(RRF: 1+2+3),0.5,0.3333333333333333,1.0
-test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,5 결합 + 질의 해석,0.5,0.3333333333333333,1.0
-test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,6 학습 순위(LambdaMART),0.4306765580733931,0.25,1.0
+test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
+test,ko_plot,탑을 오르면 원하는 걸 다 얻을 수 있다는 만화,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,1 키워드(BM25),0.3333333333333333,0.14285714285714285,1.0
+test,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,2 제목 보정,1.0,1.0,1.0
+test,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_plot,아파트에 갇혔는데 사람들이 괴물로 변함,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,ko_plot,태권도 하는 고등학생이 격투 대회에 나가는 웹툰,1 키워드(BM25),0.3154648767857287,0.125,1.0
 test,ko_plot,태권도 하는 고등학생이 격투 대회에 나가는 웹툰,2 제목 보정,0.5,0.3333333333333333,1.0
 test,ko_plot,태권도 하는 고등학생이 격투 대회에 나가는 웹툰,3 의미 검색(e5-small),0.3010299956639812,0.1111111111111111,1.0
 test,ko_plot,태권도 하는 고등학생이 격투 대회에 나가는 웹툰,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 test,ko_plot,태권도 하는 고등학생이 격투 대회에 나가는 웹툰,5 결합 + 질의 해석,1.0,1.0,1.0
 test,ko_plot,태권도 하는 고등학생이 격투 대회에 나가는 웹툰,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,1 키워드(BM25),0.2890648263178878,0.1,1.0
-test,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,2 제목 보정,0.5,0.3333333333333333,1.0
-test,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
-test,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_plot,소설 속 게으른 귀족 몸에 들어가서 영지 개발함,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,1 키워드(BM25),0.3010299956639812,0.1111111111111111,1.0
+test,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,2 제목 보정,1.0,1.0,1.0
+test,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,3 의미 검색(e5-small),1.0,1.0,1.0
+test,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_plot,용병으로 자란 애가 한국 와서 학교 다니는 거,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,ko_plot,고양이 반사신경 가진 남자애랑 고양이 몸에 갇힌 요원,1 키워드(BM25),0.0,0.0,0.0
 test,ko_plot,고양이 반사신경 가진 남자애랑 고양이 몸에 갇힌 요원,2 제목 보정,0.0,0.0,0.0
 test,ko_plot,고양이 반사신경 가진 남자애랑 고양이 몸에 갇힌 요원,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_plot,고양이 반사신경 가진 남자애랑 고양이 몸에 갇힌 요원,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,ko_plot,고양이 반사신경 가진 남자애랑 고양이 몸에 갇힌 요원,5 결합 + 질의 해석,0.3562071871080222,0.16666666666666666,1.0
+test,ko_plot,고양이 반사신경 가진 남자애랑 고양이 몸에 갇힌 요원,5 결합 + 질의 해석,0.0,0.0,0.0
 test,ko_plot,고양이 반사신경 가진 남자애랑 고양이 몸에 갇힌 요원,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,1 키워드(BM25),0.0,0.0,0.0
-test,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,2 제목 보정,0.0,0.0,0.0
-test,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,5 결합 + 질의 해석,0.3562071871080222,0.16666666666666666,1.0
-test,ko_plot,소설 속 맞고 다니는 악당으로 빙의했는데 안 맞는 게 목표,6 학습 순위(LambdaMART),0.38685280723454163,0.2,1.0
+test,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,1 키워드(BM25),0.0,0.0,0.0
+test,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,2 제목 보정,0.5,0.3333333333333333,1.0
+test,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,4 결합(RRF: 1+2+3),0.3562071871080222,0.16666666666666666,1.0
+test,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,5 결합 + 질의 해석,0.3333333333333333,0.14285714285714285,1.0
+test,ko_plot,북쪽 문파가 해체되고 남은 후계자 이야기,6 학습 순위(LambdaMART),0.5,0.3333333333333333,1.0
+test,ko_plot,권투 천재 나오는 웹툰,1 키워드(BM25),0.0,0.0,0.0
+test,ko_plot,권투 천재 나오는 웹툰,2 제목 보정,0.0,0.0,0.0
+test,ko_plot,권투 천재 나오는 웹툰,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_plot,권투 천재 나오는 웹툰,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+test,ko_plot,권투 천재 나오는 웹툰,5 결합 + 질의 해석,0.0,0.0,0.0
+test,ko_plot,권투 천재 나오는 웹툰,6 학습 순위(LambdaMART),0.0,0.0,0.0
 test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,1 키워드(BM25),0.0,0.0,0.0
 test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,2 제목 보정,0.0,0.0,0.0
 test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,3 의미 검색(e5-small),0.0,0.0,0.0
 test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
-test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,6 학습 순위(LambdaMART),0.6309297535714574,0.5,1.0
-test,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,1 키워드(BM25),0.0,0.0,0.0
-test,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,2 제목 보정,0.3562071871080222,0.16666666666666666,1.0
-test,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_plot,악녀로 게임에 들어가서 죽는 엔딩 피하는 로판,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,5 결합 + 질의 해석,0.0,0.0,0.0
+test,ko_plot,탑이 생기고 괴물이 나와서 도망칠지 싸울지 고르는,6 학습 순위(LambdaMART),0.4306765580733931,0.25,1.0
+test,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,1 키워드(BM25),0.0,0.0,0.0
+test,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,2 제목 보정,1.0,1.0,1.0
+test,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_plot,화산파 검객이 백 년 뒤에 깨어나는 무협,6 학습 순위(LambdaMART),0.6309297535714574,0.5,1.0
+test,ko_plot,아빠 손에 처형당하는 공주로 빙의,1 키워드(BM25),0.0,0.0,0.0
+test,ko_plot,아빠 손에 처형당하는 공주로 빙의,2 제목 보정,0.3333333333333333,0.14285714285714285,1.0
+test,ko_plot,아빠 손에 처형당하는 공주로 빙의,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_plot,아빠 손에 처형당하는 공주로 빙의,4 결합(RRF: 1+2+3),0.2890648263178878,0.1,1.0
+test,ko_plot,아빠 손에 처형당하는 공주로 빙의,5 결합 + 질의 해석,0.4306765580733931,0.25,1.0
+test,ko_plot,아빠 손에 처형당하는 공주로 빙의,6 학습 순위(LambdaMART),0.0,0.0,0.0
 test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,1 키워드(BM25),0.0,0.0,0.0
 test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,2 제목 보정,0.38685280723454163,0.2,1.0
 test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,3 의미 검색(e5-small),0.2890648263178878,0.1,1.0
 test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,6 학습 순위(LambdaMART),0.5,0.3333333333333333,1.0
-test,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,1 키워드(BM25),0.0,0.0,0.0
-test,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,2 제목 보정,0.0,0.0,0.0
-test,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,3 의미 검색(e5-small),0.0,0.0,0.0
-test,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,5 결합 + 질의 해석,0.0,0.0,0.0
-test,ko_plot,800년 자고 일어난 귀족 뱀파이어가 고등학교 다님,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
+test,ko_plot,4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사,6 학습 순위(LambdaMART),0.0,0.0,0.0
+test,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,1 키워드(BM25),0.0,0.0,0.0
+test,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,2 제목 보정,1.0,1.0,1.0
+test,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,3 의미 검색(e5-small),0.0,0.0,0.0
+test,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+test,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,5 결합 + 질의 해석,0.0,0.0,0.0
+test,ko_plot,찐따 고등학생이 영상 보고 싸움 배우는 웹툰,6 학습 순위(LambdaMART),0.6309297535714574,0.5,1.0
 test,ko_plot,해골 병사가 서큐버스 지키다 죽고 다시 시작함,1 키워드(BM25),0.0,0.0,0.0
 test,ko_plot,해골 병사가 서큐버스 지키다 죽고 다시 시작함,2 제목 보정,1.0,1.0,1.0
 test,ko_plot,해골 병사가 서큐버스 지키다 죽고 다시 시작함,3 의미 검색(e5-small),1.0,1.0,1.0
 test,ko_plot,해골 병사가 서큐버스 지키다 죽고 다시 시작함,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,ko_plot,해골 병사가 서큐버스 지키다 죽고 다시 시작함,5 결합 + 질의 해석,1.0,1.0,1.0
+test,ko_plot,해골 병사가 서큐버스 지키다 죽고 다시 시작함,5 결합 + 질의 해석,0.6309297535714574,0.5,1.0
 test,ko_plot,해골 병사가 서큐버스 지키다 죽고 다시 시작함,6 학습 순위(LambdaMART),0.6309297535714574,0.5,1.0
 test,ko_genre,악녀 빙의 로판,1 키워드(BM25),0.09063815133642784,0.0,0.0
 test,ko_genre,악녀 빙의 로판,2 제목 보정,0.4973811325345484,1.0,0.3
@@ -609,14 +615,14 @@ test,ko_genre,환생한 대마법사,1 키워드(BM25),0.4159584938097143,1.0,0.
 test,ko_genre,환생한 대마법사,2 제목 보정,0.8314393152098817,1.0,0.7
 test,ko_genre,환생한 대마법사,3 의미 검색(e5-small),0.03159612145651692,0.0,0.0
 test,ko_genre,환생한 대마법사,4 결합(RRF: 1+2+3),0.6795943246299155,1.0,0.5
-test,ko_genre,환생한 대마법사,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_genre,환생한 대마법사,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_genre,환생한 대마법사,5 결합 + 질의 해석,0.5377395313355666,1.0,0.3
+test,ko_genre,환생한 대마법사,6 학습 순위(LambdaMART),0.7040077825807391,1.0,0.5
 test,ko_genre,일진 학원 액션,1 키워드(BM25),0.1644714868663929,0.25,0.1
 test,ko_genre,일진 학원 액션,2 제목 보정,0.266379247589265,1.0,0.1
 test,ko_genre,일진 학원 액션,3 의미 검색(e5-small),0.29271867212107044,0.5,0.1
 test,ko_genre,일진 학원 액션,4 결합(RRF: 1+2+3),0.3072395077130968,0.3333333333333333,0.2
-test,ko_genre,일진 학원 액션,5 결합 + 질의 해석,0.9053206285482487,1.0,0.8
-test,ko_genre,일진 학원 액션,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_genre,일진 학원 액션,5 결합 + 질의 해석,0.2596682495571511,0.25,0.2
+test,ko_genre,일진 학원 액션,6 학습 순위(LambdaMART),0.23299777386192433,0.3333333333333333,0.1
 test,ko_genre,영지 경영물,1 키워드(BM25),0.0636207881989517,0.1,0.1
 test,ko_genre,영지 경영물,2 제목 보정,0.22009176629808014,1.0,0.1
 test,ko_genre,영지 경영물,3 의미 검색(e5-small),0.0,0.0,0.0
@@ -627,80 +633,80 @@ test,ko_genre,육아 로판,1 키워드(BM25),0.1388624438735545,0.5,0.1
 test,ko_genre,육아 로판,2 제목 보정,0.06827808250619695,0.0,0.0
 test,ko_genre,육아 로판,3 의미 검색(e5-small),0.0746685205050585,0.0,0.0
 test,ko_genre,육아 로판,4 결합(RRF: 1+2+3),0.13109279988210207,0.14285714285714285,0.1
-test,ko_genre,육아 로판,5 결합 + 질의 해석,0.7880438512463933,1.0,0.7
-test,ko_genre,육아 로판,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_genre,육아 로판,5 결합 + 질의 해석,0.6086429493014823,0.5,0.5
+test,ko_genre,육아 로판,6 학습 순위(LambdaMART),0.4757612617972264,1.0,0.2
 test,ko_genre,수련하는 무림 고수,1 키워드(BM25),0.27996011521595565,0.3333333333333333,0.3
 test,ko_genre,수련하는 무림 고수,2 제목 보정,0.17260427049566057,0.2,0.2
 test,ko_genre,수련하는 무림 고수,3 의미 검색(e5-small),0.16147113310985764,0.1111111111111111,0.2
 test,ko_genre,수련하는 무림 고수,4 결합(RRF: 1+2+3),0.24890832702259458,0.5,0.2
-test,ko_genre,수련하는 무림 고수,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_genre,수련하는 무림 고수,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_genre,수련하는 무림 고수,5 결합 + 질의 해석,0.32730659600126993,0.5,0.3
+test,ko_genre,수련하는 무림 고수,6 학습 순위(LambdaMART),0.3364463312648599,0.2,0.3
 test,ko_genre,아이돌 연예계,1 키워드(BM25),0.0,0.0,0.0
 test,ko_genre,아이돌 연예계,2 제목 보정,0.0,0.0,0.0
 test,ko_genre,아이돌 연예계,3 의미 검색(e5-small),0.7215194105726963,1.0,0.7
 test,ko_genre,아이돌 연예계,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,ko_genre,아이돌 연예계,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_genre,아이돌 연예계,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_genre,아이돌 연예계,5 결합 + 질의 해석,0.0,0.0,0.0
+test,ko_genre,아이돌 연예계,6 학습 순위(LambdaMART),0.0,0.0,0.0
 test,ko_genre,계약 결혼 로맨스,1 키워드(BM25),0.3753146385303278,1.0,0.2
 test,ko_genre,계약 결혼 로맨스,2 제목 보정,0.14384734847082814,0.14285714285714285,0.1
 test,ko_genre,계약 결혼 로맨스,3 의미 검색(e5-small),0.41691995200919096,0.3333333333333333,0.4
 test,ko_genre,계약 결혼 로맨스,4 결합(RRF: 1+2+3),0.3487755547605855,1.0,0.2
-test,ko_genre,계약 결혼 로맨스,5 결합 + 질의 해석,1.0,1.0,1.0
-test,ko_genre,계약 결혼 로맨스,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,ko_genre,계약 결혼 로맨스,5 결합 + 질의 해석,0.5905953582139375,1.0,0.3
+test,ko_genre,계약 결혼 로맨스,6 학습 순위(LambdaMART),0.5368232559598006,1.0,0.2
 test,en_genre,villainess reincarnated in a novel,1 키워드(BM25),0.9432379215722527,1.0,0.9
 test,en_genre,villainess reincarnated in a novel,2 제목 보정,0.03159612145651692,0.0,0.0
 test,en_genre,villainess reincarnated in a novel,3 의미 검색(e5-small),0.8353129377017654,1.0,0.7
 test,en_genre,villainess reincarnated in a novel,4 결합(RRF: 1+2+3),0.6933248925996925,0.5,0.6
 test,en_genre,villainess reincarnated in a novel,5 결합 + 질의 해석,0.6933248925996925,0.5,0.6
-test,en_genre,villainess reincarnated in a novel,6 학습 순위(LambdaMART),0.9510907186004267,1.0,0.9
+test,en_genre,villainess reincarnated in a novel,6 학습 순위(LambdaMART),0.765834525525921,1.0,0.7
 test,en_genre,post apocalyptic survival,1 키워드(BM25),0.9074250374176303,1.0,0.9
 test,en_genre,post apocalyptic survival,2 제목 보정,0.22009176629808014,1.0,0.1
 test,en_genre,post apocalyptic survival,3 의미 검색(e5-small),0.7603942752686739,1.0,0.6
 test,en_genre,post apocalyptic survival,4 결합(RRF: 1+2+3),0.7352052034243989,1.0,0.6
 test,en_genre,post apocalyptic survival,5 결합 + 질의 해석,0.8013151345851656,1.0,0.6
-test,en_genre,post apocalyptic survival,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,en_genre,post apocalyptic survival,6 학습 순위(LambdaMART),0.9575861412006988,1.0,0.9
 test,en_genre,trapped inside a video game,1 키워드(BM25),0.6211032861092015,1.0,0.5
 test,en_genre,trapped inside a video game,2 제목 보정,0.1185924038964155,0.0,0.0
 test,en_genre,trapped inside a video game,3 의미 검색(e5-small),0.5716281580104651,0.5,0.4
 test,en_genre,trapped inside a video game,4 결합(RRF: 1+2+3),0.44686973995102874,0.3333333333333333,0.4
 test,en_genre,trapped inside a video game,5 결합 + 질의 해석,0.47667875286330785,0.2,0.4
-test,en_genre,trapped inside a video game,6 학습 순위(LambdaMART),0.6666585882988726,1.0,0.5
+test,en_genre,trapped inside a video game,6 학습 순위(LambdaMART),0.6086864230239349,1.0,0.4
 test,en_genre,zombie survival,1 키워드(BM25),0.9053206285482487,1.0,0.8
 test,en_genre,zombie survival,2 제목 보정,0.5129934983407437,1.0,0.4
 test,en_genre,zombie survival,3 의미 검색(e5-small),0.9035650050446238,1.0,0.8
 test,en_genre,zombie survival,4 결합(RRF: 1+2+3),0.7758089040658401,1.0,0.6
 test,en_genre,zombie survival,5 결합 + 질의 해석,0.7784423393212775,1.0,0.6
-test,en_genre,zombie survival,6 학습 순위(LambdaMART),0.8842222191013388,1.0,0.8
-test,romaji_typo,jeonjjieok dokja sijeom,1 키워드(BM25),1.0,1.0,1.0
-test,romaji_typo,jeonjjieok dokja sijeom,2 제목 보정,1.0,1.0,1.0
-test,romaji_typo,jeonjjieok dokja sijeom,3 의미 검색(e5-small),1.0,1.0,1.0
-test,romaji_typo,jeonjjieok dokja sijeom,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,romaji_typo,jeonjjieok dokja sijeom,5 결합 + 질의 해석,1.0,1.0,1.0
-test,romaji_typo,jeonjjieok dokja sijeom,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,romaji_typo,hureasik,1 키워드(BM25),0.4306765580733931,0.25,1.0
-test,romaji_typo,hureasik,2 제목 보정,1.0,1.0,1.0
-test,romaji_typo,hureasik,3 의미 검색(e5-small),1.0,1.0,1.0
-test,romaji_typo,hureasik,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,romaji_typo,hureasik,5 결합 + 질의 해석,1.0,1.0,1.0
-test,romaji_typo,hureasik,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,romaji_typo,sss-geupjugeoyasaneunhunter,1 키워드(BM25),0.3010299956639812,0.1111111111111111,1.0
-test,romaji_typo,sss-geupjugeoyasaneunhunter,2 제목 보정,1.0,1.0,1.0
-test,romaji_typo,sss-geupjugeoyasaneunhunter,3 의미 검색(e5-small),1.0,1.0,1.0
-test,romaji_typo,sss-geupjugeoyasaneunhunter,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,romaji_typo,sss-geupjugeoyasaneunhunter,5 결합 + 질의 해석,1.0,1.0,1.0
-test,romaji_typo,sss-geupjugeoyasaneunhunter,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,en_genre,zombie survival,6 학습 순위(LambdaMART),0.8623893785099407,1.0,0.7
+test,romaji_typo,sinuitap,1 키워드(BM25),0.5,0.3333333333333333,1.0
+test,romaji_typo,sinuitap,2 제목 보정,1.0,1.0,1.0
+test,romaji_typo,sinuitap,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
+test,romaji_typo,sinuitap,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,romaji_typo,sinuitap,5 결합 + 질의 해석,1.0,1.0,1.0
+test,romaji_typo,sinuitap,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,romaji_typo,spuyeongseon,1 키워드(BM25),0.38685280723454163,0.2,1.0
+test,romaji_typo,spuyeongseon,2 제목 보정,1.0,1.0,1.0
+test,romaji_typo,spuyeongseon,3 의미 검색(e5-small),1.0,1.0,1.0
+test,romaji_typo,spuyeongseon,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,romaji_typo,spuyeongseon,5 결합 + 질의 해석,1.0,1.0,1.0
+test,romaji_typo,spuyeongseon,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,romaji_typo,swet home,1 키워드(BM25),0.5,0.3333333333333333,1.0
+test,romaji_typo,swet home,2 제목 보정,1.0,1.0,1.0
+test,romaji_typo,swet home,3 의미 검색(e5-small),1.0,1.0,1.0
+test,romaji_typo,swet home,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,romaji_typo,swet home,5 결합 + 질의 해석,1.0,1.0,1.0
+test,romaji_typo,swet home,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,romaji_typo,god of high scohol,1 키워드(BM25),1.0,1.0,1.0
 test,romaji_typo,god of high scohol,2 제목 보정,1.0,1.0,1.0
 test,romaji_typo,god of high scohol,3 의미 검색(e5-small),1.0,1.0,1.0
 test,romaji_typo,god of high scohol,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 test,romaji_typo,god of high scohol,5 결합 + 질의 해석,1.0,1.0,1.0
 test,romaji_typo,god of high scohol,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,romaji_typo,yeokdaegeum yeongj seolgyesa,1 키워드(BM25),1.0,1.0,1.0
-test,romaji_typo,yeokdaegeum yeongj seolgyesa,2 제목 보정,1.0,1.0,1.0
-test,romaji_typo,yeokdaegeum yeongj seolgyesa,3 의미 검색(e5-small),0.5,0.3333333333333333,1.0
-test,romaji_typo,yeokdaegeum yeongj seolgyesa,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,romaji_typo,yeokdaegeum yeongj seolgyesa,5 결합 + 질의 해석,1.0,1.0,1.0
-test,romaji_typo,yeokdaegeum yeongj seolgyesa,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,romaji_typo,iphagyongbyeong,1 키워드(BM25),1.0,1.0,1.0
+test,romaji_typo,iphagyongbyeong,2 제목 보정,1.0,1.0,1.0
+test,romaji_typo,iphagyongbyeong,3 의미 검색(e5-small),1.0,1.0,1.0
+test,romaji_typo,iphagyongbyeong,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,romaji_typo,iphagyongbyeong,5 결합 + 질의 해석,1.0,1.0,1.0
+test,romaji_typo,iphagyongbyeong,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,romaji_typo,nahonjamallepnewbie,1 키워드(BM25),0.0,0.0,0.0
 test,romaji_typo,nahonjamallepnewbie,2 제목 보정,1.0,1.0,1.0
 test,romaji_typo,nahonjamallepnewbie,3 의미 검색(e5-small),0.0,0.0,0.0
@@ -713,12 +719,12 @@ test,romaji_typo,nnao machine,3 의미 검색(e5-small),1.0,1.0,1.0
 test,romaji_typo,nnao machine,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 test,romaji_typo,nnao machine,5 결합 + 질의 해석,1.0,1.0,1.0
 test,romaji_typo,nnao machine,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,romaji_typo,wind breaer,1 키워드(BM25),0.3154648767857287,0.125,1.0
-test,romaji_typo,wind breaer,2 제목 보정,1.0,1.0,1.0
-test,romaji_typo,wind breaer,3 의미 검색(e5-small),1.0,1.0,1.0
-test,romaji_typo,wind breaer,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,romaji_typo,wind breaer,5 결합 + 질의 해석,1.0,1.0,1.0
-test,romaji_typo,wind breaer,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,romaji_typo,elceeed,1 키워드(BM25),0.0,0.0,0.0
+test,romaji_typo,elceeed,2 제목 보정,1.0,1.0,1.0
+test,romaji_typo,elceeed,3 의미 검색(e5-small),0.0,0.0,0.0
+test,romaji_typo,elceeed,4 결합(RRF: 1+2+3),1.0,1.0,1.0
+test,romaji_typo,elceeed,5 결합 + 질의 해석,1.0,1.0,1.0
+test,romaji_typo,elceeed,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,romaji_typo,bukgeomjeongi,1 키워드(BM25),0.0,0.0,0.0
 test,romaji_typo,bukgeomjeongi,2 제목 보정,1.0,1.0,1.0
 test,romaji_typo,bukgeomjeongi,3 의미 검색(e5-small),0.6309297535714574,0.5,1.0
@@ -731,12 +737,12 @@ test,romaji_typo,teh boxer,3 의미 검색(e5-small),1.0,1.0,1.0
 test,romaji_typo,teh boxer,4 결합(RRF: 1+2+3),1.0,1.0,1.0
 test,romaji_typo,teh boxer,5 결합 + 질의 해석,1.0,1.0,1.0
 test,romaji_typo,teh boxer,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,romaji_typo,the breker,1 키워드(BM25),0.0,0.0,0.0
-test,romaji_typo,the breker,2 제목 보정,1.0,1.0,1.0
-test,romaji_typo,the breker,3 의미 검색(e5-small),1.0,1.0,1.0
-test,romaji_typo,the breker,4 결합(RRF: 1+2+3),1.0,1.0,1.0
-test,romaji_typo,the breker,5 결합 + 질의 해석,1.0,1.0,1.0
-test,romaji_typo,the breker,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,romaji_typo,myeolmangihuuisegye,1 키워드(BM25),0.0,0.0,0.0
+test,romaji_typo,myeolmangihuuisegye,2 제목 보정,1.0,1.0,1.0
+test,romaji_typo,myeolmangihuuisegye,3 의미 검색(e5-small),0.0,0.0,0.0
+test,romaji_typo,myeolmangihuuisegye,4 결합(RRF: 1+2+3),0.6309297535714574,0.5,1.0
+test,romaji_typo,myeolmangihuuisegye,5 결합 + 질의 해석,1.0,1.0,1.0
+test,romaji_typo,myeolmangihuuisegye,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,romaji_typo,hwasangwihwan,1 키워드(BM25),1.0,1.0,1.0
 test,romaji_typo,hwasangwihwan,2 제목 보정,1.0,1.0,1.0
 test,romaji_typo,hwasangwihwan,3 의미 검색(e5-small),1.0,1.0,1.0
@@ -749,12 +755,12 @@ test,hanyoung,wodkdrmqduddndsladlrnlghksgktuTek,3 의미 검색(e5-small),0.0,0.
 test,hanyoung,wodkdrmqduddndsladlrnlghksgktuTek,4 결합(RRF: 1+2+3),0.0,0.0,0.0
 test,hanyoung,wodkdrmqduddndsladlrnlghksgktuTek,5 결합 + 질의 해석,1.0,1.0,1.0
 test,hanyoung,wodkdrmqduddndsladlrnlghksgktuTek,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,hanyoung,fpqpfdjqahtgksmsvmffpdldj,1 키워드(BM25),0.0,0.0,0.0
-test,hanyoung,fpqpfdjqahtgksmsvmffpdldj,2 제목 보정,0.0,0.0,0.0
-test,hanyoung,fpqpfdjqahtgksmsvmffpdldj,3 의미 검색(e5-small),0.0,0.0,0.0
-test,hanyoung,fpqpfdjqahtgksmsvmffpdldj,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,hanyoung,fpqpfdjqahtgksmsvmffpdldj,5 결합 + 질의 해석,1.0,1.0,1.0
-test,hanyoung,fpqpfdjqahtgksmsvmffpdldj,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,hanyoung,ehrnfdhkd,1 키워드(BM25),0.0,0.0,0.0
+test,hanyoung,ehrnfdhkd,2 제목 보정,0.0,0.0,0.0
+test,hanyoung,ehrnfdhkd,3 의미 검색(e5-small),0.0,0.0,0.0
+test,hanyoung,ehrnfdhkd,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+test,hanyoung,ehrnfdhkd,5 결합 + 질의 해석,1.0,1.0,1.0
+test,hanyoung,ehrnfdhkd,6 학습 순위(LambdaMART),1.0,1.0,1.0
 test,hanyoung,angksdmlakqjqtk,1 키워드(BM25),0.0,0.0,0.0
 test,hanyoung,angksdmlakqjqtk,2 제목 보정,0.0,0.0,0.0
 test,hanyoung,angksdmlakqjqtk,3 의미 검색(e5-small),0.0,0.0,0.0
@@ -773,30 +779,24 @@ test,hanyoung,"skxorhdwk,shfurcjswoehlek",3 의미 검색(e5-small),0.0,0.0,0.0
 test,hanyoung,"skxorhdwk,shfurcjswoehlek",4 결합(RRF: 1+2+3),0.0,0.0,0.0
 test,hanyoung,"skxorhdwk,shfurcjswoehlek",5 결합 + 질의 해석,0.0,0.0,0.0
 test,hanyoung,"skxorhdwk,shfurcjswoehlek",6 학습 순위(LambdaMART),0.0,0.0,0.0
-test,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,1 키워드(BM25),0.0,0.0,0.0
-test,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,2 제목 보정,0.0,0.0,0.0
-test,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,3 의미 검색(e5-small),0.0,0.0,0.0
-test,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,5 결합 + 질의 해석,1.0,1.0,1.0
-test,hanyoung,rmsurkrhdwkrwjfhrkdigoTejstkwjd,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,hanyoung,tlsrhkgkaRpfpqpfdjq,1 키워드(BM25),0.0,0.0,0.0
-test,hanyoung,tlsrhkgkaRpfpqpfdjq,2 제목 보정,0.0,0.0,0.0
-test,hanyoung,tlsrhkgkaRpfpqpfdjq,3 의미 검색(e5-small),0.0,0.0,0.0
-test,hanyoung,tlsrhkgkaRpfpqpfdjq,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,hanyoung,tlsrhkgkaRpfpqpfdjq,5 결합 + 질의 해석,1.0,1.0,1.0
-test,hanyoung,tlsrhkgkaRpfpqpfdjq,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,hanyoung,rmdkrsufmfwhtlagktpdy,1 키워드(BM25),0.0,0.0,0.0
-test,hanyoung,rmdkrsufmfwhtlagktpdy,2 제목 보정,0.0,0.0,0.0
-test,hanyoung,rmdkrsufmfwhtlagktpdy,3 의미 검색(e5-small),0.0,0.0,0.0
-test,hanyoung,rmdkrsufmfwhtlagktpdy,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,hanyoung,rmdkrsufmfwhtlagktpdy,5 결합 + 질의 해석,1.0,1.0,1.0
-test,hanyoung,rmdkrsufmfwhtlagktpdy,6 학습 순위(LambdaMART),1.0,1.0,1.0
-test,hanyoung,djWjekqhslcjstoddusqns,1 키워드(BM25),0.0,0.0,0.0
-test,hanyoung,djWjekqhslcjstoddusqns,2 제목 보정,0.0,0.0,0.0
-test,hanyoung,djWjekqhslcjstoddusqns,3 의미 검색(e5-small),0.0,0.0,0.0
-test,hanyoung,djWjekqhslcjstoddusqns,4 결합(RRF: 1+2+3),0.0,0.0,0.0
-test,hanyoung,djWjekqhslcjstoddusqns,5 결합 + 질의 해석,1.0,1.0,1.0
-test,hanyoung,djWjekqhslcjstoddusqns,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,hanyoung,akssusaksdprnlghksgksvmffpdldj,1 키워드(BM25),0.0,0.0,0.0
+test,hanyoung,akssusaksdprnlghksgksvmffpdldj,2 제목 보정,0.0,0.0,0.0
+test,hanyoung,akssusaksdprnlghksgksvmffpdldj,3 의미 검색(e5-small),0.0,0.0,0.0
+test,hanyoung,akssusaksdprnlghksgksvmffpdldj,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+test,hanyoung,akssusaksdprnlghksgksvmffpdldj,5 결합 + 질의 해석,1.0,1.0,1.0
+test,hanyoung,akssusaksdprnlghksgksvmffpdldj,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,hanyoung,Tkdnaehrgkr,1 키워드(BM25),0.0,0.0,0.0
+test,hanyoung,Tkdnaehrgkr,2 제목 보정,0.0,0.0,0.0
+test,hanyoung,Tkdnaehrgkr,3 의미 검색(e5-small),0.0,0.0,0.0
+test,hanyoung,Tkdnaehrgkr,4 결합(RRF: 1+2+3),0.0,0.0,0.0
+test,hanyoung,Tkdnaehrgkr,5 결합 + 질의 해석,1.0,1.0,1.0
+test,hanyoung,Tkdnaehrgkr,6 학습 순위(LambdaMART),1.0,1.0,1.0
+test,hanyoung,8zmffotmakqjqtkdmlghlrnl,1 키워드(BM25),0.0,0.0,0.0
+test,hanyoung,8zmffotmakqjqtkdmlghlrnl,2 제목 보정,0.0,0.0,0.0
+test,hanyoung,8zmffotmakqjqtkdmlghlrnl,3 의미 검색(e5-small),0.0,0.0,0.0
+test,hanyoung,8zmffotmakqjqtkdmlghlrnl,4 결합(RRF: 1+2+3),0.38685280723454163,0.2,1.0
+test,hanyoung,8zmffotmakqjqtkdmlghlrnl,5 결합 + 질의 해석,0.2890648263178878,0.1,1.0
+test,hanyoung,8zmffotmakqjqtkdmlghlrnl,6 학습 순위(LambdaMART),0.0,0.0,0.0
 test,hanyoung,djfdjqnxdmsvmffpdldjdmlrnlghks,1 키워드(BM25),0.0,0.0,0.0
 test,hanyoung,djfdjqnxdmsvmffpdldjdmlrnlghks,2 제목 보정,0.0,0.0,0.0
 test,hanyoung,djfdjqnxdmsvmffpdldjdmlrnlghks,3 의미 검색(e5-small),0.0,0.0,0.0

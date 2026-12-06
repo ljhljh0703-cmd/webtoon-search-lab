@@ -3,6 +3,7 @@ import json, pickle, time, numpy as np, pandas as pd
 import engine as E
 
 QS = E.build_queries()
+print('dict', E.set_dict_from_dev([q['q'] for q in QS if q['split'] == 'dev']))
 t0 = time.time()
 E5 = 'intfloat/multilingual-e5-small'
 E.dense_model(E5); print('e5 ready', round(time.time() - t0)); 

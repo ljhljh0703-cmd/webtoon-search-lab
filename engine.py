@@ -38,10 +38,30 @@ KDICT = {
 
 def is_ko(q): return bool(re.search('[가-힣]', q))
 
+JOSA = ['에서는', '했는데', '에서', '으로', '하는', '하고', '이가', '은', '는', '이', '가', '을', '를', '에', '로', '의', '와', '과', '도', '만', '한']
+def stem(t):
+    for j in JOSA:
+        if len(t) > len(j) + 1 and t.endswith(j): return t[:-len(j)]
+    return t
+
+BASE = {}
+for k_, v_ in KDICT.items():
+    BASE.setdefault(stem(k_), [])
+    for x in v_:
+        if x not in BASE[stem(k_)]: BASE[stem(k_)].append(x)
+ACTIVE = dict(BASE)  # set_dict_from_dev 로 개발용 질의에 나온 말만 남긴다
+
+def set_dict_from_dev(dev_queries):
+    global ACTIVE
+    seen = {stem(t) for q in dev_queries for t in q.split()}
+    ACTIVE = {k: v for k, v in BASE.items() if k in seen}
+    return len(BASE), len(ACTIVE)
+
 def expand(q):
     toks = q.split(); out = []; tags = []
     for t in toks:
-        if t in KDICT: out += KDICT[t]; tags += KDICT[t]
+        st = stem(t)
+        if st in ACTIVE: out += ACTIVE[st]; tags += ACTIVE[st]
         else: out.append(t)
     return ' '.join(out), tags
 
@@ -147,11 +167,18 @@ def build_queries():
     for gid in list(KO.keys())[30:50]:
         Q.append(('hanyoung', to_keys(KO[gid]), gid))
     # 개발용과 시험용: 유형마다 번갈아 나눔
+    # 아는 작품 찾기는 정답 작품 단위로 나눠 같은 작품이 양쪽에 들어가지 않게 한다. 장르 질의는 유형 안에서 번갈아
+    def work_split(g):
+        return 'dev' if int(hashlib.md5(str(g).encode()).hexdigest(), 16) % 2 == 0 else 'test'
     seen = {}
     out = []
     for t, q, g in Q:
-        seen[t] = seen.get(t, 0) + 1
-        out.append(dict(type=t, q=q, gold=g, split='dev' if seen[t] % 2 else 'test'))
+        if t in ('ko_genre', 'en_genre'):
+            seen[t] = seen.get(t, 0) + 1
+            sp = 'dev' if seen[t] % 2 else 'test'
+        else:
+            sp = work_split(g)
+        out.append(dict(type=t, q=q, gold=g, split=sp))
     return out
 
 def ndcg(rel, order, k=10):

@@ -1,23 +1,33 @@
 {
  "fails": [
   {
-   "type": "ko_title",
-   "q": "회귀자 사용 설명서",
-   "gold": "Hoegwija Sayongseolmyeongseo",
+   "type": "ko_plot",
+   "q": "권투 천재 나오는 웹툰",
+   "gold": "The Boxer",
    "got": [
-    "Tusinjeonsaenggi",
-    "Eoneu Nal Gongjuga Doeeobeoryeotda",
-    "Geomsulmyeongga Mangnaeadeul"
+    "Iphagyongbyeong",
+    "Natae Gongja, Nolyeog Cheonjae Doeda",
+    "Academy Cheonjaekaljabi"
    ]
   },
   {
-   "type": "en_plot",
-   "q": "teenager stuck in an apartment while residents turn into monsters",
-   "gold": "Sweet Home",
+   "type": "ko_plot",
+   "q": "아빠 손에 처형당하는 공주로 빙의",
+   "gold": "Eoneu Nal Gongjuga Doeeobeoryeotda",
    "got": [
-    "Jipguseok Jeoldaeja",
-    "Apocalypse-e Mullyu Center-reul Sumgim",
-    "Sarinma Lewellyn-ssi-ui Nangmanjeogin Jeongchan"
+    "Majon Hyeonse Ganglimgi",
+    "Agdangui Appaleul Kkosyeola",
+    "Yongsaboda Neomu Ganghaeseo Himeul Sumgim"
+   ]
+  },
+  {
+   "type": "ko_plot",
+   "q": "4천 년 동안 갇혀 있다가 가장 약한 귀족 몸으로 돌아온 대마법사",
+   "gold": "4000 Nyeon Mane Gwihwanhan Daemadosa",
+   "got": [
+    "Baekjakgaui Mangnaniga Doeeotda",
+    "Eoneu Nal Gongjuga Doeeobeoryeotda",
+    "King's Maker"
    ]
   },
   {
@@ -25,21 +35,31 @@
    "q": "skxorhdwk,shfurcjswoehlek",
    "gold": "Natae Gongja, Nolyeog Cheonjae Doeda",
    "got": [
-    "Cheolhyeolgeomga Sanyanggaeui Hoegwi",
-    "Hurejasik",
-    "Sweet Home"
+    "Oemo Jisangjuui",
+    "Myeolmang Ihuui Segye",
+    "Cheolhyeolgeomga Sanyanggaeui Hoegwi"
+   ]
+  },
+  {
+   "type": "hanyoung",
+   "q": "8zmffotmakqjqtkdmlghlrnl",
+   "gold": "8 Class Mabeopsaui Hoegwi",
+   "got": [
+    "Supyeongseon",
+    "Jeonjijeok Dokja Sijeom",
+    "Oemo Jisangjuui"
    ]
   }
  ],
  "imp": {
-  "bm25": 242,
-  "bm25_x": 523,
-  "title": 259,
-  "title_hy": 185,
-  "e5": 558,
-  "tagm": 295,
-  "logpop": 631,
-  "is_ko": 12,
-  "title_intent": 95
+  "bm25": 260,
+  "bm25_x": 578,
+  "title": 267,
+  "title_hy": 216,
+  "e5": 508,
+  "tagm": 241,
+  "logpop": 584,
+  "is_ko": 3,
+  "title_intent": 143
  }
 }

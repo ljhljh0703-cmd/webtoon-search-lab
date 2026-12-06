@@ -67,5 +67,13 @@ print(T.groupby('sys')[['ndcg', 'mrr', 'rec']].mean().round(3))
 print(T.pivot_table(index='sys', columns='type', values='ndcg', aggfunc='mean').round(2))
 imp = dict(zip(FEATS + ['logpop', 'is_ko', 'title_intent'], model.feature_importances_.tolist()))
 print(imp)
+# 질의 해석(5)과 학습 순위(6) 차이의 부트스트랩 95% 구간
+a=T[T.sys.str.startswith('5')].set_index('q').ndcg; b=T[T.sys.str.startswith('6')].set_index('q').ndcg
+d=(b-a.reindex(b.index)).values; rng=np.random.default_rng(0)
+bs=[rng.choice(d,len(d)).mean() for _ in range(2000)]
+print('6-5 diff', round(d.mean(),3), 'CI', np.percentile(bs,[2.5,97.5]).round(3), 'win/tie/loss', (d>1e-9).sum(), (abs(d)<=1e-9).sum(), (d<-1e-9).sum())
+# 생성 유형(로마자 오타, 한영 오타)과 태그 순환 유형(한국어 장르)을 뺀 평균
+R=T[~T.type.isin(['romaji_typo','hanyoung','ko_genre'])]
+print('real-ish', R.q.nunique()); print(R.groupby('sys')[['ndcg','mrr','rec']].mean().round(3))
 json.dump(dict(fails=fails, imp=imp), open('fails.json', 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(fails, ensure_ascii=False, indent=0)[:3000])
